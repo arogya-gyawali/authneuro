@@ -1,18 +1,20 @@
-"""AuthNeuro — unified entry point.
+"""AuthNeuro — Streamlit entry point (Surgeon's Console)."""
 
-Hosts both the AuthNeuro Dashboard and the Surgeon's Console as pages in a
-single Streamlit app/port. Run with: streamlit run app.py
-"""
+import importlib.util
+from pathlib import Path
 
 import streamlit as st
 
-st.set_page_config(page_title="AuthNeuro", page_icon="🧠", layout="wide")
-
-pg = st.navigation(
-    [
-        st.Page("pages/dashboard.py", title="AuthNeuro Dashboard", icon="🧠", default=True),
-        st.Page("pages/surgeon_console.py", title="Surgeon's Console", icon="🩺"),
-    ],
-    position="top",
+st.set_page_config(
+    page_title="AuthNeuro — Prior Authorization",
+    page_icon="🧠",
+    layout="wide",
+    initial_sidebar_state="expanded",
 )
-pg.run()
+
+_console_path = Path(__file__).parent / "pages" / "surgeon_console.py"
+_spec = importlib.util.spec_from_file_location("surgeon_console", _console_path)
+_module = importlib.util.module_from_spec(_spec)
+assert _spec.loader is not None
+_spec.loader.exec_module(_module)
+_module.main()

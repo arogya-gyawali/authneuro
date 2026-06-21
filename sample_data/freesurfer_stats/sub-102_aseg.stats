@@ -1,0 +1,44 @@
+# Title Segmentation stats sub-102
+#
+# generating_program mri_segstats
+# cvs_version -(FreeSurfer)-7.4.1-Mar-28-2023
+# mrisurf.c-cvs_version -(FreeSurfer)-7.4.1-Mar-28-2023
+# cmdline mri_segstats --seg mri/aseg.mgz --excludeid 0 --i mri/brain.mgz --sum mri/aseg.mgz --pv mri/norm.mgz --empty --brainmask mri/brainmask.mgz --brain-vol-from-seg --excludeid 0 --subject sub-102 --surf-wm-vol --surf-ctx-vol --supratent --subcortgray --in mri/aseg.mgz --in-intensity-name T1 --subject sub-102 --ctab $FREESURFER_HOME/ASegStatsLUT.txt
+# sysname  Linux
+# hostname  bids-recon-node-02.hospital.local
+# machine  x86_64
+# user  neuroimaging
+# anatomy_type  volume
+#
+# SUBJECTS_DIR  /data/bids/derivatives/freesurfer
+# subjectname  sub-102
+# BrainVolStatsFixed_Not_Last  1122884.0
+# Measure BrainSeg, BrainSegVol, 1122884.000000, mm^3
+# Measure BrainSegNotVent, BrainSegVolNotVent, 1021824.440000, mm^3
+# Measure SupraTentorial, SupraTentorialVol, 988137.920000, mm^3
+# Measure SupraTentorialNotVent, SupraTentorialVolNotVent, 909536.040000, mm^3
+# Measure SubCortGray, SubCortGrayVol, 69618.808000, mm^3
+#
+# Demographics  sex=M  age=41y  scanner="GE Discovery MR750 3T"
+# ClinicalNote  mesial temporal sclerosis workup; L hipp volume 3398.2 mm3 (10.6% below normative 3800 mm3)
+#
+# ColHeaders Index SegId NVoxels Volume_mm3 StructName normMean normStdDev normMin normMax normNum
+#
+StructName Volume_mm3 ThickAvg NVoxels SegId
+Left-Hippocampus 3398.2 0.183 4530 17
+Left-Lateral-Ventricle 7245.0 0.000 98234 2
+Left-Thalamus-Proper 7421.0 0.000 18432 11
+Left-Caudate 3842.0 0.000 11204 12
+Left-Putamen 5120.0 0.000 14890 13
+Left-Pallidum 1988.0 0.000 4201 14
+Left-Amygdala 1724.0 0.000 3892 18
+Left-Accumbens-area 612.0 0.000 1402 26
+Right-Hippocampus 3506.9 0.000 4675 53
+Right-Amygdala 1756.0 0.000 3955 54
+Brain-Stem 22140.0 0.000 55210 16
+entorhinal 4120.0 0.181 1471 0
+parahippocampal 3890.0 0.188 1389 0
+middletemporal 12450.0 0.221 4446 0
+temporalpole 3210.0 0.245 1146 0
+fusiform 9870.0 0.210 3525 0
+inferiortemporal 11230.0 0.233 4010 0
