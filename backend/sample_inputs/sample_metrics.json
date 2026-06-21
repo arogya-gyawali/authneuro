@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "target_structure": "Left Frontal Lobe",
+      "measured_cortical_thinning_mm": 1.82,
+      "structural_volume_loss_pct": 14.8
+    },
+    {
+      "target_structure": "Right Hippocampus",
+      "measured_cortical_thinning_mm": 1.1,
+      "structural_volume_loss_pct": 8.3
+    },
+    {
+      "target_structure": "Left Parietal Lobe",
+      "measured_cortical_thinning_mm": 0.6,
+      "structural_volume_loss_pct": 3.2
+    }
+  ]
+}
