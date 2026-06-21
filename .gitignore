@@ -8,6 +8,8 @@ backend/.env
 # Python
 __pycache__/
 *.py[cod]
+*.pyc
+*.log
 .venv/
 venv/
 
